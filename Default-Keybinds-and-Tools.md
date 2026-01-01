@@ -116,4 +116,5 @@ To fully utilize any of the included mods, it is recommended to review:
 
 These resources provide deeper insight than this overview.
 
-For se
+For server rules and updates, visit:  
+**https://www.genmc.net/**

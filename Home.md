@@ -1,0 +1,29 @@
+# 🌍 GenPlus Modpack Wiki
+
+Welcome to the **GenPlus** Wiki — the official documentation hub for the GenMC Vanilla+ modpack.
+
+GenPlus is designed to enhance Minecraft gameplay while preserving the core vanilla experience. It focuses on performance, builder-friendly tools, and subtle quality-of-life improvements.
+
+---
+
+## ✨ What is GenPlus?
+- Vanilla+ experience (no heavy gameplay changes)
+- Optimized for multiplayer (GenMC SMP)
+- Builder-focused tools
+- Lightweight & performance-friendly
+
+---
+
+## 📌 Quick Links
+- 📥 [Installation Guide](Installation-Guide)
+- 🧩 [Mod List](Mod-List)
+- 🖥️ [Server Info](Server-Info)
+- ⚙️ [Configuration & Tweaks](Configuration-and-Tweaks)
+- ❓ [FAQ](FAQ)
+
+---
+
+## 🔄 Version Support
+- **Minecraft Version:** *Latest GenMC-supported version*
+- **Loader:** Fabric
+- **Pack Status:** Actively maintained

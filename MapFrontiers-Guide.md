@@ -87,7 +87,7 @@ This is especially useful when:
 
 Frontiers can be toggled back on at any time.
 
-<!-- IMAGE: hide-frontiers-toggle -->
+<img width="111" height="355" alt="Screenshot 2026-01-01 115431" src="https://github.com/user-attachments/assets/5e641e11-f688-45f8-ac1e-99d011181871" />
 
 ---
 
@@ -101,6 +101,9 @@ Frontiers can be deleted directly from the **Frontiers menu**.
 - Use the **Delete / Trash icon** in the frontier’s options
 
 ⚠️ Deleting a frontier only removes the **visual marker** and does **not** affect any server-side claims.
+
+
+<img width="75" height="342" alt="Screenshot 2026-01-01 115451" src="https://github.com/user-attachments/assets/8c5b09a7-1899-4af9-ad61-b6cfa7338f07" />
 
 ---
 

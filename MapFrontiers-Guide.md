@@ -16,7 +16,7 @@ Press `J` to open the JourneyMap fullscreen map.
 ### Step 2 – Create a New Frontier
 On the **right side of the screen**, select **Create New Frontier**.
 
-<!-- IMAGE: <img width="66" height="327" alt="Screenshot 2026-01-01 114927" src="https://github.com/user-attachments/assets/4a1ca552-8448-4ecf-94d7-21c20e30e39b" /> -->
+<img width="66" height="327" alt="Screenshot 2026-01-01 114927" src="https://github.com/user-attachments/assets/4a1ca552-8448-4ecf-94d7-21c20e30e39b" />
 
 ---
 

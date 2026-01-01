@@ -6,6 +6,12 @@ GenPlus is designed to enhance Minecraft gameplay while preserving the core vani
 
 ---
 
+## 🌐 GenMC Server
+- **Website:** https://www.genmc.net/
+- **Server IP:** `semivanilla.genmc.net`
+
+---
+
 ## ✨ What is GenPlus?
 - Vanilla+ experience (no heavy gameplay changes)
 - Optimized for multiplayer (GenMC SMP)
@@ -24,6 +30,6 @@ GenPlus is designed to enhance Minecraft gameplay while preserving the core vani
 ---
 
 ## 🔄 Version Support
-- **Minecraft Version:** *Latest GenMC-supported version*
+- **Minecraft Version:** Latest GenMC-supported version
 - **Loader:** Fabric
 - **Pack Status:** Actively maintained

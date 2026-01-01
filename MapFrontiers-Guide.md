@@ -23,7 +23,7 @@ On the **right side of the screen**, select **Create New Frontier**.
 ### Step 3 – Choose a Shape
 Select the shape that best fits your area.
 
-<!-- IMAGE: step3-choose-shape -->
+<img width="747" height="965" alt="Screenshot 2026-01-01 115022" src="https://github.com/user-attachments/assets/508ed4a7-625c-46f9-b572-65240a8d31b2" />
 
 ---
 

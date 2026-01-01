@@ -56,7 +56,6 @@ Below is the complete list of mods included in **GenPlus**, curated to enhance p
 ---
 
 ## ⚠️ Important Notes
-- Additional mods are **not permitted** unless explicitly approved
 - Adding unapproved mods may cause instability, performance issues, or a poor multiplayer experience
 - Shaders via **Iris** are optional and configurable client-side
 - Mod list may change between versions — see the **Changelog** for updates

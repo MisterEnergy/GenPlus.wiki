@@ -36,9 +36,14 @@ MapFrontiers allows players to visually define and organize bases, towns, projec
 ### Creating a Frontier
 1. Press `J` to open the map
 2. Select **Create New Frontier** on the right side
+<img width="106" height="352" alt="Screenshot 2026-01-01 104427" src="https://github.com/user-attachments/assets/ee7ec145-d99a-4a12-9a3d-08507dcc777e" />
 3. Choose a shape
+<img width="730" height="499" alt="Screenshot 2026-01-01 104609" src="https://github.com/user-attachments/assets/0556ece2-f235-4915-bb30-bda09f336b40" />
 4. Name the frontier
+<img width="1263" height="517" alt="Screenshot 2026-01-01 104639" src="https://github.com/user-attachments/assets/4cbd286a-a208-440d-88ab-b72743ed5d00" />
+
 5. Adjust the frontier to the desired area
+<img width="1034" height="861" alt="Screenshot 2026-01-01 104700" src="https://github.com/user-attachments/assets/5197cf69-0646-4834-a69e-10c6dc231333" />
 
 > Screenshots may be provided below for reference.
 

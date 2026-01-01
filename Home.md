@@ -14,7 +14,7 @@ GenPlus is designed to enhance Minecraft gameplay while preserving the core vani
 
 ## ✨ What is GenPlus?
 - Vanilla+ experience (no heavy gameplay changes)
-- Optimized for multiplayer (GenMC SMP)
+- Optimized for multiplayer (GenMC Semi-Vanilla SMP)
 - Builder-focused tools
 - Lightweight & performance-friendly
 
@@ -25,7 +25,10 @@ GenPlus is designed to enhance Minecraft gameplay while preserving the core vani
 - 🧩 [Mod List](Mod-List)
 - 🖥️ [Server Info](Server-Info)
 - ⚙️ [Configuration & Tweaks](Configuration-and-Tweaks)
+- 🎛️ [Default Keybinds & Tools](Default-Keybinds-and-Tools)
 - ❓ [FAQ](FAQ)
+- 🔄 [Changelog](Changelog)
+- ❤️ [Credits](Credits)
 
 ---
 

@@ -34,7 +34,7 @@ Below is the complete list of mods included in **GenPlus**, curated to enhance p
 ---
 
 ## 🎨 Visual Enhancements
-- Iris Shaders (optional)
+- Iris Shaders
 - Continuity
 - Entity Texture Features
 - Entity Model Features

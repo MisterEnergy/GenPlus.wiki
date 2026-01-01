@@ -23,9 +23,9 @@ GenPlus is designed to enhance Minecraft gameplay while preserving the core vani
 ## 📌 Quick Links
 - 📥 [Installation Guide](Installation-Guide)
 - 🧩 [Mod List](Mod-List)
-- 🖥️ [Server Info](Server-Info)
 - ⚙️ [Configuration & Tweaks](Configuration-and-Tweaks)
 - 🎛️ [Default Keybinds & Tools](Default-Keybinds-and-Tools)
+- 🗺️ [MapFrontiers Guide](MapFrontiers-Guide)
 - ❓ [FAQ](FAQ)
 - 🔄 [Changelog](Changelog)
 - ❤️ [Credits](Credits)
@@ -35,4 +35,5 @@ GenPlus is designed to enhance Minecraft gameplay while preserving the core vani
 ## 🔄 Version Support
 - **Minecraft Version:** Latest GenMC-supported version
 - **Loader:** Fabric
+- **Distribution:** CurseForge
 - **Pack Status:** Actively maintained

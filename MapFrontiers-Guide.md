@@ -70,10 +70,13 @@ Options include:
 
 Enable or disable these based on personal preference.
 
-<!-- IMAGE: announcements-settings -->
+<img width="219" height="52" alt="Screenshot 2026-01-01 122152" src="https://github.com/user-attachments/assets/7394a88a-fed8-4d32-a32c-dc4f0e127b2f" />
 
 ---
+---
+<img width="1017" height="492" alt="Screenshot 2026-01-01 122206" src="https://github.com/user-attachments/assets/36167ec5-18e2-438e-96be-6e31f685a291" />
 
+---
 ## 👁️ Hiding Frontiers (Helpful for Sub-Frontiers)
 
 Hiding frontiers can make it easier to work with **nested or overlapping frontiers**.

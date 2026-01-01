@@ -34,35 +34,27 @@ Give the frontier a clear, recognizable name.
 
 ---
 
-### Step 5 – Adjust the Frontier
-Resize and position the frontier to cover the desired area.
-
-<!-- IMAGE: step5-adjust-frontier -->
-
----
-
 ## ✏️ Editing an Existing Frontier
 
 Frontiers can be adjusted at any time.
 
-### Step 1 – Open the Frontier Menu
-Click the **Frontiers button** on the main map screen.
+### Step 1 – Open the Map
+Press `J` to open the JourneyMap fullscreen map.
+On the **right side of the screen**, select **Edit Frontier**.
 
-<!-- IMAGE: edit-step1-frontier-button -->
+<img width="68" height="327" alt="Screenshot 2026-01-01 121818" src="https://github.com/user-attachments/assets/55671ce1-6e50-4110-a77f-6d8c5cced51e" />
 
 ---
 
 ### Step 2 – Select the Frontier
 Select the frontier you wish to edit from the list.
 
-<!-- IMAGE: edit-step2-select-frontier -->
-
 ---
 
 ### Step 3 – Resize the Frontier
-Click and drag the corners or edges to re-adjust the area.
+Click and drag the corners to re-adjust the area.
 
-<!-- IMAGE: edit-step3-resize-frontier -->
+<img width="680" height="470" alt="Screenshot 2026-01-01 121939" src="https://github.com/user-attachments/assets/e6bf1325-fc6b-4f18-b731-7aae66549ce7" />
 
 ---
 

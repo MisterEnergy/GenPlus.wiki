@@ -30,7 +30,7 @@ Select the shape that best fits your area.
 ### Step 4 – Name the Frontier
 Give the frontier a clear, recognizable name.
 
-<!-- IMAGE: step4-name-frontier -->
+<img width="1279" height="972" alt="Screenshot 2026-01-01 115123" src="https://github.com/user-attachments/assets/14257c57-0f48-46f9-abe3-95c67f2ec80b" />
 
 ---
 

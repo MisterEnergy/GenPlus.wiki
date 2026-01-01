@@ -1,8 +1,6 @@
 # 🧩 Mod List
 
-Below is the complete list of mods included in **GenPlus**, curated to enhance performance, building, visuals, and quality-of-life while maintaining a true Vanilla+ experience on the GenMC Semi-Vanilla SMP.
-
-> Mod selection is multiplayer-safe and aligned with GenMC server guidelines.
+GenPlus includes a curated selection of mods focused on performance, building, visuals, and quality-of-life.
 
 ---
 
@@ -16,7 +14,7 @@ Below is the complete list of mods included in **GenPlus**, curated to enhance p
 
 ---
 
-## 🏗️ Building & Utility Tools
+## 🏗️ Building & Utility
 - WorldEdit
 - Litematica
 - Crafting Tweaks
@@ -34,7 +32,7 @@ Below is the complete list of mods included in **GenPlus**, curated to enhance p
 ---
 
 ## 🎨 Visual Enhancements
-- Iris Shaders (optional)
+- Iris Shaders
 - Continuity
 - Entity Texture Features
 - Entity Model Features
@@ -42,7 +40,7 @@ Below is the complete list of mods included in **GenPlus**, curated to enhance p
 
 ---
 
-## 🔊 Audio Enhancements
+## 🔊 Audio
 - Sound Physics Remastered
 
 ---
@@ -55,7 +53,6 @@ Below is the complete list of mods included in **GenPlus**, curated to enhance p
 
 ---
 
-## ⚠️ Important Notes
-- Adding unapproved mods may cause instability, performance issues, or a poor multiplayer experience
-- Shaders via **Iris** are optional and configurable client-side
-- Mod list may change between versions — see the **Changelog** for updates
+## ⚠️ Notes
+- Shaders are optional
+- Mod list may change between versions
